@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef } from 'react';
-import { RiskBadge, StatusBadge } from '../../components/Badges';
+import { RiskBadge, StatusBadge } from './Badges';
 
 export default function SubmissionModal({ submission, onClose, onStatusChange }) {
   const [remarks, setRemarks] = useState(submission.officerRemarks || '');
